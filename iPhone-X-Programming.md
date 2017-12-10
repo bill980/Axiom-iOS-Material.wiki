@@ -8,6 +8,8 @@
 
 * [03-Dec-2017](http://swift.sandbox.bluemix.net/#/repl/5a23ccc4611ae32dcff51a0d)
 
+* [20-Dec-2017](http://swift.sandbox.bluemix.net/#/repl/5a2d0b03d4b25118f33e1f4a)
+
 
 **VM/Hackintosh**
 
