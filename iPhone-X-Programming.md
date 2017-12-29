@@ -12,6 +12,9 @@
 
 * [17-Dec-2017](https://drive.google.com/open?id=1lfBVW7i6Ep5Y39mjcFwRDWd4UjFqB4Lj)
 
+* [24-Dec-2017](https://drive.google.com/open?id=1_bsLnXKqP3y1QwS6Qs1DcbEog735Z5ue)
+
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
