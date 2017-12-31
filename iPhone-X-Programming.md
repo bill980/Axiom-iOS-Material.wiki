@@ -14,6 +14,7 @@
 
 * [24-Dec-2017](https://drive.google.com/open?id=1_bsLnXKqP3y1QwS6Qs1DcbEog735Z5ue)
 
+* [31-Dec-2017](https://drive.google.com/open?id=14a-5NeerYwVhXNJHlb6jcdFGKv5YaIiK)
 
 **VM/Hackintosh**
 
