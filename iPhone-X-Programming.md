@@ -16,7 +16,7 @@
 
 * [31-Dec-2017](https://drive.google.com/open?id=14a-5NeerYwVhXNJHlb6jcdFGKv5YaIiK)
 
-**Lab Tasks **
+**Lab Tasks**
 
 * [24-Dec-2017](https://drive.google.com/open?id=1BFAQuD6x8CfLIU0_RTFJxWgL7f125hZu)
 
