@@ -6,7 +6,9 @@
 
 **Class Code**
 
-* [03-Dec-2017](http://swift.sandbox.bluemix.net/#/repl/5a23ccc4611ae32dcff51a0d)
+* [14-Jan-2018](https://iswift.org/playground?6fcM8s&v=3)
+
+* [21-Jan-2018](https://drive.google.com/open?id=1fTWaCNPgiSE-W6P72CIvwL6f9YJnw397)
 
 **VM/Hackintosh**
 
