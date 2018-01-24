@@ -18,6 +18,11 @@
 
 * [07-Jan-2018](https://drive.google.com/open?id=17inA-unZ2t4qApbPSFFKHUiq1CSUswQa)
 
+* [14-Jan-2018](https://drive.google.com/open?id=1Hd9IvPgzT0WWcLPu47cf7CbAZxN8h5Pz)
+
+* [21-Jan-2018](https://drive.google.com/open?id=1t3qA0Rk5kn6m23IqOECqsYjYx9nxPvhp)
+
+
 
 **Lab Tasks**
 
