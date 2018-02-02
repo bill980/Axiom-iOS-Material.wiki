@@ -22,6 +22,7 @@
 
 * [21-Jan-2018](https://drive.google.com/open?id=1t3qA0Rk5kn6m23IqOECqsYjYx9nxPvhp)
 
+* [28-Jan-2018](https://drive.google.com/open?id=1hN94fdNMDT29xQDaZ2VCs6UK6KulKj5D)
 
 
 **Lab Tasks**
