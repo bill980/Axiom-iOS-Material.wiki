@@ -12,6 +12,10 @@
 
 * [28-Jan-2018](https://drive.google.com/open?id=1Lai1JILvvzEmdNrMn4ZqDHyM8aQx5LLo)
 
+**Lab Tasks**
+
+* [04-Feb-2018](https://drive.google.com/open?id=17JkdqmuYVZJaYt8HKJKEA5bEjgV77pPk)
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
