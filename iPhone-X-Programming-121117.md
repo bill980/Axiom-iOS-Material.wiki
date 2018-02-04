@@ -39,6 +39,8 @@
 
 * [27-Jan-2018](https://drive.google.com/open?id=14nZ2jzPuFkHPbddOB0hCSPRcAYAeA4Bp)
 
+* [04-Feb-2018](https://drive.google.com/open?id=1dhMi-dGPWCMouWB7vVTiy3Rdo8fRFw8R)
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
