@@ -12,6 +12,8 @@
 
 * [28-Jan-2018](https://drive.google.com/open?id=1Lai1JILvvzEmdNrMn4ZqDHyM8aQx5LLo)
 
+* [04-Feb-2018](https://drive.google.com/open?id=1BNGbiC7BuofRcmsGRqnE1d2CoE6bUxlG)
+
 **Lab Tasks**
 
 * [04-Feb-2018](https://drive.google.com/open?id=17JkdqmuYVZJaYt8HKJKEA5bEjgV77pPk)
