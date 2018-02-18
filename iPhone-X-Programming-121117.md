@@ -45,7 +45,7 @@
 
 * [04-Feb-2018](https://drive.google.com/open?id=1dhMi-dGPWCMouWB7vVTiy3Rdo8fRFw8R)
 
-* [11-Feb-2018](Lab Cancelled)
+* [11-Feb-2018] Lab Cancelled
 
 **VM/Hackintosh**
 
