@@ -21,6 +21,8 @@
 
 * [04-Feb-2018](https://drive.google.com/open?id=17JkdqmuYVZJaYt8HKJKEA5bEjgV77pPk)
 
+* [18-Feb-2018](https://drive.google.com/open?id=1U2gf7PiqKQeuQLJejVX5FFcByICqmeTM)
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
