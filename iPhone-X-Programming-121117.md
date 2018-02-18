@@ -47,6 +47,9 @@
 
 * 11-Feb-2018 - Lab Cancelled
 
+* [18-Feb-2018](https://drive.google.com/open?id=1KBOLo9ALKO8sE_2yInGFH9Et4SWOzjnM)
+
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
