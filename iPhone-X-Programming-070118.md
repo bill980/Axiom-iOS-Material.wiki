@@ -18,6 +18,13 @@
 
 * [18-Feb-2018](https://drive.google.com/open?id=1dcF5igYeEtluAVy6NYhw24Q1_4tyBTVg)
 
+* [25-Feb-2018 off due to blockchain seminar]
+
+* [04-Mar-2018 off due to blockchain seminar]
+
+* [11-Mar-2018](https://drive.google.com/open?id=1JU73qwdXr1wgwvW8Yh_4s4WJr_YMCzsw)
+
+
 **Lab Tasks**
 
 * [04-Feb-2018](https://drive.google.com/open?id=17JkdqmuYVZJaYt8HKJKEA5bEjgV77pPk)
