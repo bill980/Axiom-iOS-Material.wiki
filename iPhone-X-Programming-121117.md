@@ -30,6 +30,11 @@
 
 * [18-Feb-2018](https://drive.google.com/open?id=1FUss2EtHzcx6HnFZg4VG4XqtjwWX0K3B)
 
+* [25-Feb-2018 off due to blockchain seminar]
+
+* [04-Mar-2018 off due to blockchain seminar]
+
+* [11-Mar-2018](https://drive.google.com/open?id=17inA-unZ2t4qApbPSFFKHUiq1CSUswQa)
 
 **Lab Tasks**
 
