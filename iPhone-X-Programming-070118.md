@@ -33,6 +33,12 @@
 
 * [18-Feb-2018](https://drive.google.com/open?id=1U2gf7PiqKQeuQLJejVX5FFcByICqmeTM)
 
+* [25-Feb-2018 off due to blockchain seminar]
+
+* [04-Mar-2018 off due to blockchain seminar]
+
+* [11-Mar-2018](https://drive.google.com/open?id=1ug_YURC0Sw75ib_YoSMHoM13zI5WILPt)
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
