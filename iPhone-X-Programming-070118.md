@@ -24,6 +24,14 @@
 
 * [11-Mar-2018](https://drive.google.com/open?id=1JU73qwdXr1wgwvW8Yh_4s4WJr_YMCzsw)
 
+* [18-Mar-2018 off due to Light Issue]
+
+* [25-Mar-2018 off due to PSL Final]
+
+* [01-Apr-2018](https://drive.google.com/open?id=1DzJuphx2IiTuO7nzgxrUVytaPB6hUZcK)
+
+* [08-Apr-2018](https://drive.google.com/open?id=16hEgClNsHhUETH6mqn2eMebSAJRtVW8I)
+
 
 **Lab Tasks**
 
