@@ -46,6 +46,8 @@
 
 * [15-Apr-2018](https://drive.google.com/open?id=1wZax9KES6p1uf8pKUEIyEx_wIQt9HRnD)
 
+* [22-Apr-2018](https://drive.google.com/open?id=16PePmloRW2TWYpas9-umdSXfhbXxFLKI)
+
 **Lab Tasks**
 
 * [24-Dec-2017](https://drive.google.com/open?id=1BFAQuD6x8CfLIU0_RTFJxWgL7f125hZu)
@@ -79,6 +81,7 @@
 * [01-Apr-2018](https://drive.google.com/open?id=1a2OLckdjUm4DO9zhTIemMpjfZdBVgEjj)
 
 * [08-Apr-2018](https://drive.google.com/open?id=1GYYBwlnkmckXHGDh-duiQfpl35gZGVIW)
+
 
 **VM/Hackintosh**
 
