@@ -38,6 +38,7 @@
 
 * [29-Apr-2018](https://drive.google.com/open?id=1tZIeZTEyA6g8E9ZzPcTaXVhJ-fgW8eUM)
 
+* [06-May-2018](https://drive.google.com/open?id=1h924KbusBRE0ohCO4UMtjaR-ne5qytZa)
 
 **Lab Tasks**
 
