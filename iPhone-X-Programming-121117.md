@@ -97,7 +97,7 @@
 
 * [06-May-2018](https://drive.google.com/open?id=1a4k83i8ee_bIQUs97Kg5BmVpmkrfbelZ)
 
-* [13-May-2018](https://drive.google.com/open?id=1oMdlVnQWMabx0n1G1w0QzgqbPkJtP0qt) | * [Solutions](https://drive.google.com/open?id=1D749L_n422Y8bu4tE1qdq6yDQtraieBd)
+* [13-May-2018](https://drive.google.com/open?id=1oMdlVnQWMabx0n1G1w0QzgqbPkJtP0qt) | [SOLUTION](https://drive.google.com/open?id=1D749L_n422Y8bu4tE1qdq6yDQtraieBd)
 
 **VM/Hackintosh**
 
