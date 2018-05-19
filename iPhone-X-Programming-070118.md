@@ -72,7 +72,7 @@
 
 * [06-May-2018](https://drive.google.com/open?id=1LIrAJWu9zYubJ1AnZ3t6lydFHMj3UVB8)
 
-* [13-May-2018](https://drive.google.com/open?id=1VnyRG6Tza45ZJJtEaSbAGDZOoUXwGvT8)
+* [13-May-2018](https://drive.google.com/open?id=1VnyRG6Tza45ZJJtEaSbAGDZOoUXwGvT8) | [SOLUTION](https://drive.google.com/open?id=1q4izmIbuNG0109oD0AxXvf1WqmottS49)
 
 **VM/Hackintosh**
 
