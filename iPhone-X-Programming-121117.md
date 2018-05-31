@@ -99,6 +99,10 @@
 
 * [13-May-2018](https://drive.google.com/open?id=1oMdlVnQWMabx0n1G1w0QzgqbPkJtP0qt) | [SOLUTION](https://drive.google.com/open?id=1D749L_n422Y8bu4tE1qdq6yDQtraieBd)
 
+* [20-May-2018]- Test 2
+
+* [27-May-2018]- (https://drive.google.com/open?id=14jjF_5ou2i-0jmWGeJuwbsAG33bkboLP)
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
