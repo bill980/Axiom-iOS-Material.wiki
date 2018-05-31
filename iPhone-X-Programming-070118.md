@@ -74,6 +74,10 @@
 
 * [13-May-2018](https://drive.google.com/open?id=1VnyRG6Tza45ZJJtEaSbAGDZOoUXwGvT8) | [SOLUTION](https://drive.google.com/open?id=1q4izmIbuNG0109oD0AxXvf1WqmottS49)
 
+* 20-May-2018 - Test 2
+
+* [27-May-2018](https://drive.google.com/open?id=11N3_gbDTDf2Za1cndgp6soeUg-fMgslb)
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
