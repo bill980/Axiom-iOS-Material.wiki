@@ -99,7 +99,7 @@
 
 * [13-May-2018](https://drive.google.com/open?id=1oMdlVnQWMabx0n1G1w0QzgqbPkJtP0qt) | [SOLUTION](https://drive.google.com/open?id=1D749L_n422Y8bu4tE1qdq6yDQtraieBd)
 
-* [20-May-2018] - Test 2
+* 20-May-2018 - Test 2
 
 * [27-May-2018] (https://drive.google.com/open?id=14jjF_5ou2i-0jmWGeJuwbsAG33bkboLP)
 
