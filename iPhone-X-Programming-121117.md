@@ -54,6 +54,13 @@
 
 * [13-May-2018](https://drive.google.com/open?id=1X9sjgH6p-Y-d6IY8kh2QqXU6dTo-UF7i)
 
+* [20-May-2018](https://drive.google.com/open?id=1l-Voxw-K6VfmtX0CKvY5eQx5HA-itCNA)
+
+* [27-May-2018](https://drive.google.com/open?id=1K-hChFJ0Weubc3y3xsZiws74OlMZ3Cqf)
+
+* [03-Jun-2018](https://drive.google.com/open?id=1nqaU4zIRqm82WxQkOiOFkMgn8KNKlBI3)
+
+
 
 **Lab Tasks**
 
