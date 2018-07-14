@@ -64,6 +64,9 @@
 
 * [1-July-2018](https://drive.google.com/open?id=1OOAj_W7SqcnULab7jrS8LbA8GurFg-OH)
 
+* [8-July-2018](https://drive.google.com/open?id=17lH6Bagy6HgF7Es6aDeme53ZVh3Vv1ve)
+
+
 **Lab Tasks**
 
 * [24-Dec-2017](https://drive.google.com/open?id=1BFAQuD6x8CfLIU0_RTFJxWgL7f125hZu)
