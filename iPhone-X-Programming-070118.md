@@ -54,6 +54,8 @@
 
 * [8-July-2018](https://drive.google.com/open?id=1fd6G1q-SZ5jaCxKWmSUqXXKLb_aI3k_L)
 
+* [15-July-2018](https://drive.google.com/open?id=1FmgcgZyDqiNzQtZWYKQUm6qe2rkTMAh2)
+
 
 **Lab Tasks**
 
