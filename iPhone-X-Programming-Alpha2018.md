@@ -8,6 +8,10 @@
 
 * [29-July-2018](https://drive.google.com/open?id=1d4Wz6uk3PZAiSxXcE6npM4IL0c25a0mq)
 
+* [5-August-2018](https://drive.google.com/open?id=1KiNL0W4Jz1n_GFINMFga0clP8EGRtw5G)
+
+
+
 
 
 **Lab Tasks**
