@@ -4,6 +4,12 @@
 
 * [Swift Programming Guide - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/TheBasics.html#//apple_ref/doc/uid/TP40014097-CH5-ID309)
 
+**Nano Degree Material**
+
+* [12-Aug-2018](https://drive.google.com/open?id=1Sw6YNvStzNdW5B57vkLQXb0wYRAWQ5gb)
+
+
+
 **Class Code**
 
 * [14-Jan-2018](https://iswift.org/playground?6fcM8s&v=3)
