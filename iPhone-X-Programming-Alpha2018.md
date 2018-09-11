@@ -18,10 +18,12 @@
 
 * [02-September-2018](https://drive.google.com/open?id=1T9CTgdFSHF0kckzvFq2wPzK6Zm9ddHQo)
 
+* [09-September-2018](https://drive.google.com/open?id=1pNOR_DuO2qCuOGpmvx-ie0935P_kfyTd)
 
 
 **Lab Tasks**
 
+* [09-September-2018](https://drive.google.com/open?id=11YXL996ldkXaZVyWsa7dUCuV9pA7rP57)
 
 **VM/Hackintosh**
 
