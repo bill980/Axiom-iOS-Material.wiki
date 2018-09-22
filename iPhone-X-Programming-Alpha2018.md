@@ -27,6 +27,10 @@
 
 * [09-September-2018](https://drive.google.com/open?id=11YXL996ldkXaZVyWsa7dUCuV9pA7rP57)
 
+* [16-September-2018](https://drive.google.com/open?id=140k5Hs1gyE4fW-kHpWoKrK74LP3rPqB7)
+
+
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
