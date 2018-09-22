@@ -20,6 +20,8 @@
 
 * [09-September-2018](https://drive.google.com/open?id=1pNOR_DuO2qCuOGpmvx-ie0935P_kfyTd)
 
+* [16-September-2018](https://drive.google.com/open?id=1wkyTb19AICmfwJZFWRkb2ikC7MH5-6o2)
+
 
 **Lab Tasks**
 
