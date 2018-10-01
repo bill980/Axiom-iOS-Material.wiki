@@ -31,6 +31,8 @@
 
 * [16-September-2018](https://drive.google.com/open?id=140k5Hs1gyE4fW-kHpWoKrK74LP3rPqB7)
 
+* [30-September-2018](https://drive.google.com/open?id=13PwuPOKL9kyka_oSmAygKUqKpBezIHC9)
+
 
 
 **VM/Hackintosh**
