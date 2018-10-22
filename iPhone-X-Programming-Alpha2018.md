@@ -30,6 +30,7 @@
 
 * [14-October-2018](https://drive.google.com/open?id=1Tfvg98OkaCOoj0EbtQSNbPEvTum8iQcR)
 
+* [21-October-2018](https://drive.google.com/open?id=1_j4w98teCP-frUs73jS5llfudMSDgttf)
 
 **Lab Tasks**
 
@@ -44,6 +45,8 @@
 * [07-October-2018](Swift 1 Test)
 
 * [14-October-2018](https://drive.google.com/open?id=10de0GvDZfvPh1DHROnvA4KAVLtkcz9gL)
+
+* [21-October-2018](https://drive.google.com/open?id=1TCjsSHyHdksgFXHP6zgBHickVmlCICy0)
 
 
 
