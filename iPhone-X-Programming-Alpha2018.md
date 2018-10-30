@@ -32,6 +32,10 @@
 
 * [21-October-2018](https://drive.google.com/open?id=1_j4w98teCP-frUs73jS5llfudMSDgttf)
 
+* [28-October-2018](https://drive.google.com/open?id=1UqSh2gg8xbyTOCqc1kg6JBU4S3JyOtKf)
+
+
+
 **Lab Tasks**
 
 * [09-September-2018](https://drive.google.com/open?id=11YXL996ldkXaZVyWsa7dUCuV9pA7rP57)
@@ -47,6 +51,8 @@
 * [14-October-2018](https://drive.google.com/open?id=10de0GvDZfvPh1DHROnvA4KAVLtkcz9gL)
 
 * [21-October-2018](https://drive.google.com/open?id=1TCjsSHyHdksgFXHP6zgBHickVmlCICy0)
+
+* [28-October-2018](https://drive.google.com/open?id=1jtPUaAh1VuRMjg2Tiob3Ga5YHi3tp2kw)
 
 
 
