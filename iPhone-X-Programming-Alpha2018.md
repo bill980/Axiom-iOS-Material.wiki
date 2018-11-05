@@ -34,6 +34,8 @@
 
 * [28-October-2018](https://drive.google.com/open?id=1UqSh2gg8xbyTOCqc1kg6JBU4S3JyOtKf)
 
+* [04-November-2018](https://drive.google.com/open?id=18HFq3-K_NmRpHc1WR8HAL5ZrSZ8Khnux)
+
 
 
 **Lab Tasks**
