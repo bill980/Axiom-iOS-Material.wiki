@@ -56,6 +56,8 @@
 
 * [28-October-2018](https://drive.google.com/open?id=1jtPUaAh1VuRMjg2Tiob3Ga5YHi3tp2kw)
 
+* [04-November-2018](https://drive.google.com/open?id=1YMcejAqpD91gbZP7fR5r1sr7V-8qTa9D)
+
 
 
 **VM/Hackintosh**
