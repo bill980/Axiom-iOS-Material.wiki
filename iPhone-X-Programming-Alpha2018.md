@@ -36,6 +36,7 @@
 
 * [04-November-2018](https://drive.google.com/open?id=18HFq3-K_NmRpHc1WR8HAL5ZrSZ8Khnux)
 
+* [11-November-2018](https://drive.google.com/open?id=1bOz9EhX_h-82a_qPTqzcErZFaAZ81Vtu)
 
 
 **Lab Tasks**
@@ -58,6 +59,7 @@
 
 * [04-November-2018](https://drive.google.com/open?id=1YMcejAqpD91gbZP7fR5r1sr7V-8qTa9D)
 
+* [11-November-2018](https://drive.google.com/open?id=15-tVdA0dh1Kvi9omDSdxOf25EzCrHvYb)
 
 
 **VM/Hackintosh**
