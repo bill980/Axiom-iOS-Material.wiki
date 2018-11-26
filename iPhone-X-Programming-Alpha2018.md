@@ -40,6 +40,7 @@
 
 * [18-November-2018](https://drive.google.com/open?id=1e3oaR348WJ90UxgQm73LPPKMHt071PPC)
 
+* [25-November-2018](https://drive.google.com/open?id=1N5z7WhY8jyleM9b_6-igJ70X2a4duVRd)
 
 **Lab Tasks**
 
@@ -64,6 +65,10 @@
 * [11-November-2018](https://drive.google.com/open?id=15-tVdA0dh1Kvi9omDSdxOf25EzCrHvYb)
 
 * [18-November-2018](Swift 2 Test)
+
+* [25-November-2018](https://drive.google.com/open?id=1oksl22lBvo_xPj8h8EmXRosOWWPtyFSA)
+
+
 
 
 **VM/Hackintosh**
