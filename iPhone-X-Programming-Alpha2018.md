@@ -42,6 +42,10 @@
 
 * [25-November-2018](https://drive.google.com/open?id=1N5z7WhY8jyleM9b_6-igJ70X2a4duVRd)
 
+* [02-December-2018](https://drive.google.com/open?id=1wBWZZUNpXnVr6f2KGHeKdUYGxvl1nldo)
+
+
+
 **Lab Tasks**
 
 * [09-September-2018](https://drive.google.com/open?id=11YXL996ldkXaZVyWsa7dUCuV9pA7rP57)
@@ -67,6 +71,10 @@
 * [18-November-2018](Swift 2 Test)
 
 * [25-November-2018](https://drive.google.com/open?id=1oksl22lBvo_xPj8h8EmXRosOWWPtyFSA)
+
+* [25-November-2018](https://drive.google.com/open?id=1Ag-YKcYM3Yd8sHObMOL8JI3EcP2Abu2V)
+
+
 
 
 
