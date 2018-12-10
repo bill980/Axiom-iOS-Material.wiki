@@ -44,6 +44,7 @@
 
 * [02-December-2018](https://drive.google.com/open?id=1wBWZZUNpXnVr6f2KGHeKdUYGxvl1nldo)
 
+* [09-December-2018](PIAIC Event)
 
 
 **Lab Tasks**
@@ -72,10 +73,9 @@
 
 * [25-November-2018](https://drive.google.com/open?id=1oksl22lBvo_xPj8h8EmXRosOWWPtyFSA)
 
-* [25-November-2018](https://drive.google.com/open?id=1Ag-YKcYM3Yd8sHObMOL8JI3EcP2Abu2V)
+* [02-December-2018](https://drive.google.com/open?id=1Ag-YKcYM3Yd8sHObMOL8JI3EcP2Abu2V)
 
-
-
+* [09-December-2018](PIAIC Event)
 
 
 
