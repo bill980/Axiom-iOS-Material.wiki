@@ -79,6 +79,8 @@
 
 * [09-December-2018](PIAIC Event)
 
+* [16-December-2018](https://drive.google.com/open?id=1mZI9KJFW4jVj0xo3ytKY2e3iGwNqFXek)
+
 
 
 **VM/Hackintosh**
