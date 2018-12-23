@@ -86,6 +86,10 @@
 
 * [16-December-2018](https://drive.google.com/open?id=1mZI9KJFW4jVj0xo3ytKY2e3iGwNqFXek)
 
+* [23-December-2018](https://drive.google.com/open?id=1Nc94_0xrA45_nMYrKSw8_vq0hK2160zH)
+
+
+
 
 
 **VM/Hackintosh**
