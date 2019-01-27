@@ -57,8 +57,9 @@
 * [13-January-2018](https://drive.google.com/open?id=1LeSva_SWxMprm8BCSGxfqeo8rGJr6iHO)
 
 * [20-January-2018](https://drive.google.com/open?id=10PlL-Nr1YJ9k1i548Icy7keWpUqnhr6l)
- 
 
+* [27-January-2018](https://drive.google.com/open?id=1qlfIFKEwPTClnhfypL_E9vQZuQm89po-)
+ 
 
 **Lab Tasks**
 
