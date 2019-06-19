@@ -27,6 +27,8 @@
 
 * [09-June-2019](https://drive.google.com/open?id=1EBRs8L-XUCjViACVDSFfxcYN5lBFiyII)
 
+* [16-June-2019](https://drive.google.com/open?id=1e1F4R2dIpC9EUwbkNj6GZzO1LxdOahoI)
+
 
 **Lab Tasks**
 
