@@ -45,3 +45,7 @@
 * [16-June-2019](https://drive.google.com/open?id=19YDJjPsResyiXE_4oGfq3F1iirAbTmIg)
 
 * [30-June-2019](https://drive.google.com/open?id=1LRmtqOHhfwbMNg0Ul8f4gKeAbAbZ-2iC)
+
+* [07-July-2019](https://drive.google.com/open?id=1jVgMnMoma_xgA6nYgDjxTlNw4ghUqriY)
+
+
