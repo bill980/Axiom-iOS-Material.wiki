@@ -35,6 +35,10 @@
 
 * [07-July-2019](https://drive.google.com/open?id=1ndWCK0ZMuhwn9saazjDeLHK7adtaS59X)
 
+* [14-July-2019](https://drive.google.com/open?id=15FlwQp_BFpio_sGQ63ZoFZQ04mrqETCA)
+
+
+
 
 
 
@@ -43,14 +47,20 @@
 
 * [26-May-2019](https://drive.google.com/open?id=11YXL996ldkXaZVyWsa7dUCuV9pA7rP57)
 
+* [02-June-2019](https://drive.google.com/open?id=11YXL996ldkXaZVyWsa7dUCuV9pA7rP57)
+
 * [09-June-2019](https://drive.google.com/open?id=140k5Hs1gyE4fW-kHpWoKrK74LP3rPqB7)
 
 * [16-June-2019](https://drive.google.com/open?id=19YDJjPsResyiXE_4oGfq3F1iirAbTmIg)
+
+* [23-June-2019](https://drive.google.com/open?id=19YDJjPsResyiXE_4oGfq3F1iirAbTmIg)
 
 * [30-June-2019](https://drive.google.com/open?id=1LRmtqOHhfwbMNg0Ul8f4gKeAbAbZ-2iC)
 
 * [07-July-2019](https://drive.google.com/open?id=1jVgMnMoma_xgA6nYgDjxTlNw4ghUqriY)
 
 * [14-July-2018](https://drive.google.com/open?id=10de0GvDZfvPh1DHROnvA4KAVLtkcz9gL)
+
+* [21-July-2018](https://drive.google.com/open?id=1eAnn11THY5wcS0J4LaLKx7ChqCohV040)
 
 
