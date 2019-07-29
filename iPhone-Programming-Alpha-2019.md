@@ -37,7 +37,11 @@
 
 * [14-July-2019](https://drive.google.com/open?id=15FlwQp_BFpio_sGQ63ZoFZQ04mrqETCA)
 
+* [App Development]
 
+* [21-July-2019](https://drive.google.com/open?id=1KZ3TFG7ah6QzZpD30XNjQe8JP8Y6z5xk)
+
+* [28-July-2019](https://drive.google.com/open?id=19Ksf4WZVT-rnqROCwFI2ucMsjgnptuw3)
 
 
 
@@ -63,4 +67,5 @@
 
 * [21-July-2018](https://drive.google.com/open?id=1eAnn11THY5wcS0J4LaLKx7ChqCohV040)
 
+* [28-July-2018](https://drive.google.com/open?id=1eAnn11THY5wcS0J4LaLKx7ChqCohV040)
 
