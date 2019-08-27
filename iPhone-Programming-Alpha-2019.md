@@ -45,9 +45,9 @@
 
 * [04-August-2019](https://drive.google.com/open?id=1uTtc1MMgwkVJphh16UFNwY_DE-Nd6Qbo)
 
-* [11-August-2019](Eid)
+* [11-August-2019]("Eid")
 
-* [18-August-2019](Class Cancelled)
+* [18-August-2019]("Class Cancelled")
 
 * [21-August-2019](https://drive.google.com/open?id=1752LoM-dpdtFBowJhsKEMNzU1jeJ70cJ)
 
@@ -77,13 +77,13 @@
 
 * [28-July-2018](https://drive.google.com/open?id=1eAnn11THY5wcS0J4LaLKx7ChqCohV040)
 
-* [04-August-2018](XCode Basic)
+* [04-August-2018]("XCode Basic")
 
-* [11-August-2019](Eid)
+* [11-August-2019]("Eid")
 
-* [18-August-2019](Class Cancelled)
+* [18-August-2019]("Class Cancelled")
 
-* [21-August-2018](Pitch Perfect App UI)
+* [21-August-2018]("Pitch Perfect App UI")
 
 
 
