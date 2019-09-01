@@ -49,7 +49,7 @@
 
 * [18-August-2019]("Class Cancelled")
 
-* [21-August-2019](https://drive.google.com/open?id=1752LoM-dpdtFBowJhsKEMNzU1jeJ70cJ)
+* [25-August-2019](https://drive.google.com/open?id=1-A-eyFaTJipjyJr-hYyJcR-rMFCT3a6T)
 
 
 
@@ -83,7 +83,7 @@
 
 * [18-August-2019]("Class Cancelled")
 
-* [21-August-2018]("Pitch Perfect App UI")
+* [25-August-2018]("Pitch Perfect App UI")
 
 
 
