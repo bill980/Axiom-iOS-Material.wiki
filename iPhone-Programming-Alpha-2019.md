@@ -51,7 +51,9 @@
 
 * [25-August-2019](https://drive.google.com/open?id=1-A-eyFaTJipjyJr-hYyJcR-rMFCT3a6T)
 
+* [01-September-2019](https://drive.google.com/open?id=1vUa7r_jPnFUil0XSSSsyeUOzR5_Vv4rH)
 
+* [08-September-2019]("Class Cancelled"
 
 
 **Lab Tasks**
@@ -85,7 +87,7 @@
 
 * [25-August-2018]("Pitch Perfect App UI")
 
+* [01-September-2018]("Pitch Perfect App Full Application")
 
-
-
+* [08-September-2018]("Class Cancelled")
 
