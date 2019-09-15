@@ -55,6 +55,7 @@
 
 * [08-September-2019]("Class Cancelled"
 
+* [15-September-2019](https://drive.google.com/open?id=1l2fzbUdzQbz3EiACnCPkxusHpSqT4sZI)
 
 **Lab Tasks**
 
@@ -90,4 +91,6 @@
 * [01-September-2018]("Pitch Perfect App Full Application")
 
 * [08-September-2018]("Class Cancelled")
+
+* [15-September-2019](Dice App and Colour Maker Apps )
 
