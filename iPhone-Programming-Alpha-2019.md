@@ -57,6 +57,10 @@
 
 * [15-September-2019](https://drive.google.com/open?id=1l2fzbUdzQbz3EiACnCPkxusHpSqT4sZI)
 
+* [22-September-2019](https://drive.google.com/open?id=1_bQzzTmdYIsNwVdU4qk5VdwtIOntbVrU)
+
+
+
 **Lab Tasks**
 
 
@@ -92,5 +96,9 @@
 
 * [08-September-2018]("Class Cancelled")
 
-* [15-September-2019](Dice App and Colour Maker Apps )
+* [15-September-2019](Dice App and Colour Maker Apps)
+
+* [22-September-2019](Todo Application)
+
+
 
