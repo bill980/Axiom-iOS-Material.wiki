@@ -59,6 +59,8 @@
 
 * [22-September-2019](https://drive.google.com/open?id=1_bQzzTmdYIsNwVdU4qk5VdwtIOntbVrU)
 
+* [29-September-2019](https://drive.google.com/open?id=1NU98dTTtQnywoJ516GH6yirrmJh8fAYq)
+
 
 
 **Lab Tasks**
@@ -100,5 +102,6 @@
 
 * [22-September-2019](Todo Application)
 
+* [29-September-2019](Todo Application with Custom Cell and Delegate)
 
 
