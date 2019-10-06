@@ -61,6 +61,8 @@
 
 * [29-September-2019](https://drive.google.com/open?id=1NU98dTTtQnywoJ516GH6yirrmJh8fAYq)
 
+* [06-October-2019](https://drive.google.com/open?id=1-t2RbGhgma5yd5uZlLqaC31okqBeyb6c)
+
 
 
 **Lab Tasks**
@@ -103,5 +105,9 @@
 * [22-September-2019](Todo Application)
 
 * [29-September-2019](Todo Application with Custom Cell and Delegate)
+
+* [06-October-2019](Meme Application First Version)
+
+
 
 
