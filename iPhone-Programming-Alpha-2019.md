@@ -63,7 +63,11 @@
 
 * [06-October-2019](https://drive.google.com/open?id=1-t2RbGhgma5yd5uZlLqaC31okqBeyb6c)
 
+* [13-October-2019](https://drive.google.com/open?id=1WetPGdbU709MPhI3Ufl7Rxy6DkjZnz5I)
 
+* [20-October-2019](https://drive.google.com/open?id=159IxIeZyp4RM3ndYQFhFVESveFVtHbR4)
+
+* [27-October-2019](https://drive.google.com/open?id=1lpGRyWjr-jyNG4VS-FriM-etKRWTpAMw)
 
 **Lab Tasks**
 
@@ -108,6 +112,10 @@
 
 * [06-October-2019](Meme Application First Version)
 
+* [13-October-2019](Meme App Second Version)
 
+* [20-October-2019](Json Parsing)
+
+* [27-October-2019](Cat Image App)
 
 
