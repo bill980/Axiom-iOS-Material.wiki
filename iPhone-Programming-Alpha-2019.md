@@ -69,6 +69,8 @@
 
 * [27-October-2019](https://drive.google.com/open?id=1lpGRyWjr-jyNG4VS-FriM-etKRWTpAMw)
 
+* [03-November-2019](https://drive.google.com/open?id=1eZojZcX1pqT0uhMKcLcD4fLsQlRrTkmV)
+
 **Lab Tasks**
 
 
@@ -117,5 +119,7 @@
 * [20-October-2019](Json Parsing)
 
 * [27-October-2019](Cat Image App)
+
+* [03-November-2019](Json Parsing with Jsonplaceholder)
 
 
