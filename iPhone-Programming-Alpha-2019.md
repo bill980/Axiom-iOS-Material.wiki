@@ -71,6 +71,9 @@
 
 * [03-November-2019](https://drive.google.com/open?id=1eZojZcX1pqT0uhMKcLcD4fLsQlRrTkmV)
 
+* [17-November-2019](https://drive.google.com/open?id=1IiVE2y8eLt0oHqSYpxWC_ZuiES5n2Xbe)
+
+
 **Lab Tasks**
 
 
@@ -121,5 +124,7 @@
 * [27-October-2019](Cat Image App)
 
 * [03-November-2019](Json Parsing with Jsonplaceholder)
+
+* [17-November-2019](Simple Todo App with Firebase)
 
 
