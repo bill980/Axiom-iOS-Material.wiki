@@ -73,6 +73,8 @@
 
 * [17-November-2019](https://drive.google.com/open?id=1IiVE2y8eLt0oHqSYpxWC_ZuiES5n2Xbe)
 
+* [24-November-2019](https://drive.google.com/open?id=1dg16rNLcI0CZtAkv7I4XGsRC1GXW4mp0)
+
 
 **Lab Tasks**
 
@@ -127,4 +129,4 @@
 
 * [17-November-2019](Simple Todo App with Firebase)
 
-
+* [24-November-2019](Call back function with Firebase)
