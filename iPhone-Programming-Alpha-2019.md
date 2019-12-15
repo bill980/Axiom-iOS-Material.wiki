@@ -79,6 +79,7 @@
 
 * [08-December-2019](https://drive.google.com/open?id=1fyzhMFKJfsG_j69qhewfvtD5i2r081l9)
 
+* [15-December-2019](https://drive.google.com/open?id=1WY0YSTMQfUwqaJ0wMZyNqKwbNQv4iAL5)
 
 **Lab Tasks**
 
@@ -138,3 +139,5 @@
 * [01-December-2019](Firebase Email Authentication)
 
 * [08-December-2019](User Flow with Authenticated user)
+
+* [15-December-2019]()
