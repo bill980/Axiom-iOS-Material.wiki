@@ -81,6 +81,9 @@
 
 * [15-December-2019](https://drive.google.com/open?id=1WY0YSTMQfUwqaJ0wMZyNqKwbNQv4iAL5)
 
+* [22-December-2019](https://drive.google.com/open?id=1aVLZtoyl4JbnDJFYD8t0T5f0_JFC_3tE)
+
+
 **Lab Tasks**
 
 
@@ -141,3 +144,5 @@
 * [08-December-2019](User Flow with Authenticated user)
 
 * [15-December-2019]()
+
+* [22-December-2019]()
