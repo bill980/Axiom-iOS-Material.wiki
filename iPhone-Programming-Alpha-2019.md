@@ -87,6 +87,7 @@
 
 * [11-January-2019](https://drive.google.com/open?id=1RcNCGi4b0pLJLB711O-fHLscO8ZBZJQ0)
 
+* [19-January-2019](https://drive.google.com/open?id=1arzY21AKh7IhyneKsnf6MTUsUFgvYFcH)
 
 **Lab Tasks**
 
