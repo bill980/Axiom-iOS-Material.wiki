@@ -89,9 +89,9 @@
 
 * [19-January-2020](https://drive.google.com/open?id=1arzY21AKh7IhyneKsnf6MTUsUFgvYFcH)
 
-* [26-January-2020](CoreMl- Last Class)
+* [26-January-2020](https://drive.google.com/open?id=1FTtf_8LPLeGqleL4VuR5Ho8Js9xdnK3J)
 
-* [02-February-2020](Introduction to SwiftUI)
+* [02-February-2020](https://drive.google.com/open?id=1iACbO9rcB5pLbAk3Sz2XxDUGow3R6JkE)
 
 **Lab Tasks**
 
